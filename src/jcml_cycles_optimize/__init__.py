@@ -60,7 +60,7 @@ needs_restart = False
 
 # { create the side panel item }
 class OptimizeTab(bpy.types.Panel):
-    bl_label = "Cycles Render Optimizer"
+    bl_label = "JCML'S Cycles Render Optimizer"
     bl_space_type = 'VIEW_3D'
     bl_region_type = 'UI'
     bl_category = "Cycles Optimize"

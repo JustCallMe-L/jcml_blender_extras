@@ -1,0 +1,5 @@
+The following will go  here when I get to it lol
+
+__init__.py - script
+blender_manifest.toml - the description stuff 
+assets/toon_shaders.blend - all the toon shader textures

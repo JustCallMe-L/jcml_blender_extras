@@ -1,13 +1,13 @@
 schema_version = "1.0.0"
 
-id = "cycles_optimize"
+id = "jcml_cycles_optimize"
 version = "1.0.0"
-name = "Optimize Cycles"
+name = "Just Call Me L's Optimize Cycles Script"
 tagline = "A one-click tool to optimize those pesky Cycles render speeds"
 maintainer = "Just Call Me 'L'"
 type = "add-on"
 
-website = "https://github.com/JustCallMe-L/Cycles-Render-Optimizer"
+website = "https://github.com/JustCallMe-L/jcml_blender_extras"
 tags = ["Render"]
 
 blender_version_min = "4.5.0"
