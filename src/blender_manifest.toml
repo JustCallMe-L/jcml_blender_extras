@@ -1,0 +1,15 @@
+schema_version = "1.0.0"
+
+id = "cycles_optimize"
+version = "1.0.0"
+name = "Optimize Cycles"
+tagline = "A one-click tool to optimize those pesky Cycles render speeds"
+maintainer = "Just Call Me 'L'"
+type = "add-on"
+
+website = "https://github.com/JustCallMe-L/Cycles-Render-Optimizer"
+tags = ["Render"]
+
+blender_version_min = "4.5.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
